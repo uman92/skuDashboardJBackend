@@ -1,0 +1,1158 @@
+[
+  {
+    "skuId": "SKU0001",
+    "productEnrichment": {
+      "facet_id": "FACET001",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Electronics",
+      "brand": "TechCorp",
+      "attributes": {
+        "color": "Black",
+        "material": "Aluminum",
+        "warranty": "2 years"
+      }
+    },
+    "sku_full_info": {
+      "name": "Smartphone X Pro",
+      "description": "Latest premium smartphone with advanced features",
+      "price": 899.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.25,
+      "dimensions": {
+        "length": 15.5,
+        "width": 7.8,
+        "height": 0.9,
+        "unit": "cm"
+      },
+      "images": [
+        "phone_pro_1.jpg",
+        "phone_pro_2.jpg",
+        "phone_pro_3.jpg"
+      ]
+    },
+    "olifData": {
+      "origin": "China",
+      "importDate": "2024-01-15",
+      "complianceCertifications": [
+        "FCC",
+        "CE",
+        "RoHS",
+        "WEEE"
+      ]
+    },
+    "gtin": "1234567890123456",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse A",
+    "auditInfo": {
+      "createdBy": "admin",
+      "createdAt": "2024-01-10T10:00:00Z",
+      "lastModifiedBy": "admin",
+      "lastModifiedAt": "2024-01-15T14:30:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0002",
+    "productEnrichment": {
+      "facet_id": "",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Clothing",
+      "brand": "FashionBrand",
+      "attributes": {
+        "size": "L",
+        "color": "Blue",
+        "material": "Cotton"
+      }
+    },
+    "sku_full_info": {
+      "name": "Premium Cotton T-Shirt",
+      "description": "High-quality cotton t-shirt with comfortable fit",
+      "price": 24.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.18,
+      "dimensions": {
+        "length": 32.0,
+        "width": 26.0,
+        "height": 0.3,
+        "unit": "cm"
+      },
+      "images": [
+        "tshirt_blue_1.jpg",
+        "tshirt_blue_2.jpg"
+      ]
+    },
+    "olifData": {
+      "origin": "India",
+      "importDate": "2024-01-20",
+      "complianceCertifications": [
+        "OEKO-TEX",
+        "GOTS"
+      ]
+    },
+    "gtin": "",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse B",
+    "auditInfo": {
+      "createdBy": "user1",
+      "createdAt": "2024-01-18T09:00:00Z",
+      "lastModifiedBy": "user1",
+      "lastModifiedAt": "2024-01-20T11:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0003",
+    "productEnrichment": {
+      "facet_id": "FACET003",
+      "facetSection": {
+        "transactable": false
+      },
+      "category": "Books",
+      "brand": "BookPublisher",
+      "attributes": {
+        "language": "English",
+        "pages": "450",
+        "binding": "Hardcover"
+      }
+    },
+    "sku_full_info": {
+      "name": "Advanced Java Programming Guide",
+      "description": "Comprehensive guide to advanced Java concepts and best practices",
+      "price": 39.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.6,
+      "dimensions": {
+        "length": 24.0,
+        "width": 19.0,
+        "height": 2.5,
+        "unit": "cm"
+      },
+      "images": [
+        "java_book_1.jpg"
+      ]
+    },
+    "olifData": null,
+    "gtin": "9876543210987654",
+    "mtep_substitutions_allowed": false,
+    "warehouse": "Warehouse C",
+    "auditInfo": {
+      "createdBy": "editor",
+      "createdAt": "2024-01-05T08:00:00Z",
+      "lastModifiedBy": "editor",
+      "lastModifiedAt": "2024-01-12T16:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0004",
+    "productEnrichment": {
+      "facet_id": "FACET004",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Home & Garden",
+      "brand": "HomeDecor",
+      "attributes": {
+        "style": "Modern",
+        "color": "White",
+        "material": "Ceramic"
+      }
+    },
+    "sku_full_info": {
+      "name": "Ceramic Vase Set",
+      "description": "Elegant ceramic vase set for home decoration",
+      "price": 79.99,
+      "currency": "USD",
+      "availability": "Limited Stock",
+      "weight": 1.2,
+      "dimensions": {
+        "length": 20.0,
+        "width": 20.0,
+        "height": 30.0,
+        "unit": "cm"
+      },
+      "images": [
+        "vase_set_1.jpg",
+        "vase_set_2.jpg"
+      ]
+    },
+    "olifData": {
+      "origin": "Portugal",
+      "importDate": "2024-01-25",
+      "complianceCertifications": [
+        "ISO 9001",
+        "CE Mark"
+      ]
+    },
+    "gtin": "5556667778889999",
+    "mtep_substitutions_allowed": null,
+    "warehouse": "Warehouse D",
+    "auditInfo": {
+      "createdBy": "designer",
+      "createdAt": "2024-01-22T12:00:00Z",
+      "lastModifiedBy": "designer",
+      "lastModifiedAt": "2024-01-25T15:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0005",
+    "productEnrichment": {
+      "facet_id": "FACET005",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Sports & Outdoors",
+      "brand": "SportGear",
+      "attributes": {
+        "type": "Running",
+        "size": "42",
+        "color": "Red",
+        "waterproof": true
+      }
+    },
+    "sku_full_info": {
+      "name": "Professional Running Shoes",
+      "description": "High-performance running shoes with advanced cushioning technology",
+      "price": 129.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.35,
+      "dimensions": {
+        "length": 28.0,
+        "width": 12.0,
+        "height": 8.0,
+        "unit": "cm"
+      },
+      "images": [
+        "running_shoes_1.jpg",
+        "running_shoes_2.jpg",
+        "running_shoes_3.jpg"
+      ]
+    },
+    "olifData": {
+      "origin": "Vietnam",
+      "importDate": "2024-01-30",
+      "complianceCertifications": [
+        "ISO 14001",
+        "OEKO-TEX"
+      ]
+    },
+    "gtin": "1112223334445555",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse E",
+    "auditInfo": {
+      "createdBy": "sports_manager",
+      "createdAt": "2024-01-28T10:00:00Z",
+      "lastModifiedBy": "sports_manager",
+      "lastModifiedAt": "2024-01-30T13:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0006",
+    "productEnrichment": {
+      "facet_id": "FACET006",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Electronics",
+      "brand": "TechCorp",
+      "attributes": {
+        "color": "Silver",
+        "material": "Aluminum",
+        "warranty": "1 year"
+      }
+    },
+    "sku_full_info": {
+      "name": "Wireless Headphones",
+      "description": "Premium wireless headphones with noise cancellation",
+      "price": 199.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.3,
+      "dimensions": {
+        "length": 18.0,
+        "width": 16.0,
+        "height": 8.0,
+        "unit": "cm"
+      },
+      "images": ["headphones_1.jpg", "headphones_2.jpg"]
+    },
+    "olifData": {
+      "origin": "Taiwan",
+      "importDate": "2024-01-12",
+      "complianceCertifications": ["FCC", "CE", "Bluetooth"]
+    },
+    "gtin": "2223334445556666",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse F",
+    "auditInfo": {
+      "createdBy": "tech_user",
+      "createdAt": "2024-01-08T14:00:00Z",
+      "lastModifiedBy": "tech_user",
+      "lastModifiedAt": "2024-01-12T16:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0007",
+    "productEnrichment": {
+      "facet_id": "",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Clothing",
+      "brand": "FashionBrand",
+      "attributes": {
+        "size": "M",
+        "color": "Red",
+        "material": "Polyester"
+      }
+    },
+    "sku_full_info": {
+      "name": "Sports Jacket",
+      "description": "Lightweight sports jacket for outdoor activities",
+      "price": 89.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.4,
+      "dimensions": {
+        "length": 35.0,
+        "width": 28.0,
+        "height": 1.0,
+        "unit": "cm"
+      },
+      "images": ["jacket_1.jpg", "jacket_2.jpg"]
+    },
+    "olifData": {
+      "origin": "Bangladesh",
+      "importDate": "2024-01-18",
+      "complianceCertifications": ["OEKO-TEX", "GOTS"]
+    },
+    "gtin": "3334445556667777",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse G",
+    "auditInfo": {
+      "createdBy": "fashion_user",
+      "createdAt": "2024-01-15T09:00:00Z",
+      "lastModifiedBy": "fashion_user",
+      "lastModifiedAt": "2024-01-18T11:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0008",
+    "productEnrichment": {
+      "facet_id": "FACET008",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Home & Garden",
+      "brand": "HomeDecor",
+      "attributes": {
+        "style": "Classic",
+        "color": "Brown",
+        "material": "Wood"
+      }
+    },
+    "sku_full_info": {
+      "name": "Wooden Coffee Table",
+      "description": "Elegant wooden coffee table with storage",
+      "price": 299.99,
+      "currency": "USD",
+      "availability": "Limited Stock",
+      "weight": 15.0,
+      "dimensions": {
+        "length": 120.0,
+        "width": 60.0,
+        "height": 45.0,
+        "unit": "cm"
+      },
+      "images": ["table_1.jpg", "table_2.jpg", "table_3.jpg"]
+    },
+    "olifData": {
+      "origin": "Indonesia",
+      "importDate": "2024-01-22",
+      "complianceCertifications": ["FSC", "ISO 9001"]
+    },
+    "gtin": "4445556667778888",
+    "mtep_substitutions_allowed": false,
+    "warehouse": "Warehouse H",
+    "auditInfo": {
+      "createdBy": "designer",
+      "createdAt": "2024-01-20T10:00:00Z",
+      "lastModifiedBy": "designer",
+      "lastModifiedAt": "2024-01-22T15:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0009",
+    "productEnrichment": {
+      "facet_id": "FACET009",
+      "facetSection": {
+        "transactable": false
+      },
+      "category": "Books",
+      "brand": "BookPublisher",
+      "attributes": {
+        "language": "English",
+        "pages": "320",
+        "binding": "Paperback"
+      }
+    },
+    "sku_full_info": {
+      "name": "Data Science Handbook",
+      "description": "Comprehensive guide to data science and machine learning",
+      "price": 49.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.8,
+      "dimensions": {
+        "length": 25.0,
+        "width": 20.0,
+        "height": 2.0,
+        "unit": "cm"
+      },
+      "images": ["book_1.jpg"]
+    },
+    "olifData": {
+      "origin": "USA",
+      "importDate": "2024-01-10",
+      "complianceCertifications": ["ISBN", "Library Binding"]
+    },
+    "gtin": "5556667778889999",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse I",
+    "auditInfo": {
+      "createdBy": "publisher",
+      "createdAt": "2024-01-05T12:00:00Z",
+      "lastModifiedBy": "publisher",
+      "lastModifiedAt": "2024-01-10T14:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0010",
+    "productEnrichment": {
+      "facet_id": "FACET010",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Sports & Outdoors",
+      "brand": "SportGear",
+      "attributes": {
+        "type": "Fitness",
+        "size": "Universal",
+        "color": "Black",
+        "resistance": "Adjustable"
+      }
+    },
+    "sku_full_info": {
+      "name": "Resistance Bands Set",
+      "description": "Professional resistance bands for strength training",
+      "price": 39.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.5,
+      "dimensions": {
+        "length": 30.0,
+        "width": 20.0,
+        "height": 5.0,
+        "unit": "cm"
+      },
+      "images": ["bands_1.jpg", "bands_2.jpg"]
+    },
+    "olifData": {
+      "origin": "Malaysia",
+      "importDate": "2024-01-25",
+      "complianceCertifications": ["ISO 14001", "OEKO-TEX"]
+    },
+    "gtin": "6667778889990000",
+    "mtep_substitutions_allowed": null,
+    "warehouse": "Warehouse J",
+    "auditInfo": {
+      "createdBy": "fitness_manager",
+      "createdAt": "2024-01-22T08:00:00Z",
+      "lastModifiedBy": "fitness_manager",
+      "lastModifiedAt": "2024-01-25T12:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0011",
+    "productEnrichment": {
+      "facet_id": "FACET011",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Beauty",
+      "brand": "BeautyPro",
+      "attributes": {
+        "type": "Skincare",
+        "volume": "50ml",
+        "skin_type": "All Types"
+      }
+    },
+    "sku_full_info": {
+      "name": "Anti-Aging Serum",
+      "description": "Advanced anti-aging serum with retinol",
+      "price": 79.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.1,
+      "dimensions": {
+        "length": 8.0,
+        "width": 3.0,
+        "height": 12.0,
+        "unit": "cm"
+      },
+      "images": ["serum_1.jpg", "serum_2.jpg"]
+    },
+    "olifData": {
+      "origin": "South Korea",
+      "importDate": "2024-01-28",
+      "complianceCertifications": ["FDA", "EU Cosmetics", "KFDA"]
+    },
+    "gtin": "7778889990001111",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse K",
+    "auditInfo": {
+      "createdBy": "beauty_specialist",
+      "createdAt": "2024-01-25T11:00:00Z",
+      "lastModifiedBy": "beauty_specialist",
+      "lastModifiedAt": "2024-01-28T13:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0012",
+    "productEnrichment": {
+      "facet_id": "FACET012",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Automotive",
+      "brand": "AutoCorp",
+      "attributes": {
+        "type": "Accessory",
+        "compatibility": "Universal",
+        "material": "Silicone"
+      }
+    },
+    "sku_full_info": {
+      "name": "Car Phone Mount",
+      "description": "Universal car phone mount with suction cup",
+      "price": 29.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.2,
+      "dimensions": {
+        "length": 12.0,
+        "width": 8.0,
+        "height": 15.0,
+        "unit": "cm"
+      },
+      "images": ["mount_1.jpg", "mount_2.jpg"]
+    },
+    "olifData": {
+      "origin": "Hong Kong",
+      "importDate": "2024-01-30",
+      "complianceCertifications": ["CE", "RoHS", "FCC"]
+    },
+    "gtin": "8889990001112222",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse L",
+    "auditInfo": {
+      "createdBy": "auto_specialist",
+      "createdAt": "2024-01-28T09:00:00Z",
+      "lastModifiedBy": "auto_specialist",
+      "lastModifiedAt": "2024-01-30T10:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0013",
+    "productEnrichment": {
+      "facet_id": "FACET013",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Toys",
+      "brand": "ToyWorld",
+      "attributes": {
+        "age_range": "3-8 years",
+        "type": "Educational",
+        "material": "Plastic"
+      }
+    },
+    "sku_full_info": {
+      "name": "Building Blocks Set",
+      "description": "Educational building blocks for children",
+      "price": 59.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 1.5,
+      "dimensions": {
+        "length": 25.0,
+        "width": 25.0,
+        "height": 10.0,
+        "unit": "cm"
+      },
+      "images": ["blocks_1.jpg", "blocks_2.jpg", "blocks_3.jpg"]
+    },
+    "olifData": {
+      "origin": "Thailand",
+      "importDate": "2024-02-01",
+      "complianceCertifications": ["ASTM F963", "EN71", "ISO 8124"]
+    },
+    "gtin": "9990001112223333",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse M",
+    "auditInfo": {
+      "createdBy": "toy_specialist",
+      "createdAt": "2024-01-30T10:00:00Z",
+      "lastModifiedBy": "toy_specialist",
+      "lastModifiedAt": "2024-02-01T14:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0014",
+    "productEnrichment": {
+      "facet_id": "FACET014",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Electronics",
+      "brand": "TechCorp",
+      "attributes": {
+        "type": "Smart Home",
+        "connectivity": "WiFi",
+        "color": "White"
+      }
+    },
+    "sku_full_info": {
+      "name": "Smart Light Bulb",
+      "description": "WiFi-enabled smart light bulb with voice control",
+      "price": 24.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.15,
+      "dimensions": {
+        "length": 6.0,
+        "width": 6.0,
+        "height": 10.0,
+        "unit": "cm"
+      },
+      "images": ["bulb_1.jpg", "bulb_2.jpg"]
+    },
+    "olifData": {
+      "origin": "China",
+      "importDate": "2024-01-26",
+      "complianceCertifications": ["FCC", "CE", "UL", "Energy Star"]
+    },
+    "gtin": "0001112223334444",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse N",
+    "auditInfo": {
+      "createdBy": "smart_home_specialist",
+      "createdAt": "2024-01-24T13:00:00Z",
+      "lastModifiedBy": "smart_home_specialist",
+      "lastModifiedAt": "2024-01-26T16:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0015",
+    "productEnrichment": {
+      "facet_id": "FACET015",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Clothing",
+      "brand": "FashionBrand",
+      "attributes": {
+        "size": "S",
+        "color": "Green",
+        "material": "Organic Cotton"
+      }
+    },
+    "sku_full_info": {
+      "name": "Organic T-Shirt",
+      "description": "Eco-friendly organic cotton t-shirt",
+      "price": 34.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.2,
+      "dimensions": {
+        "length": 28.0,
+        "width": 22.0,
+        "height": 0.3,
+        "unit": "cm"
+      },
+      "images": ["tshirt_green_1.jpg", "tshirt_green_2.jpg"]
+    },
+    "olifData": {
+      "origin": "India",
+      "importDate": "2024-01-29",
+      "complianceCertifications": ["GOTS", "OEKO-TEX", "Fair Trade"]
+    },
+    "gtin": "1112223334445555",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse O",
+    "auditInfo": {
+      "createdBy": "eco_fashion_specialist",
+      "createdAt": "2024-01-27T11:00:00Z",
+      "lastModifiedBy": "eco_fashion_specialist",
+      "lastModifiedAt": "2024-01-29T13:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0016",
+    "productEnrichment": {
+      "facet_id": "FACET016",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Home & Garden",
+      "brand": "HomeDecor",
+      "attributes": {
+        "style": "Minimalist",
+        "color": "Gray",
+        "material": "Metal"
+      }
+    },
+    "sku_full_info": {
+      "name": "Wall Clock",
+      "description": "Modern minimalist wall clock",
+      "price": 45.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.8,
+      "dimensions": {
+        "length": 30.0,
+        "width": 30.0,
+        "height": 3.0,
+        "unit": "cm"
+      },
+      "images": ["clock_1.jpg", "clock_2.jpg"]
+    },
+    "olifData": {
+      "origin": "Germany",
+      "importDate": "2024-01-31",
+      "complianceCertifications": ["CE", "ISO 9001", "Made in Germany"]
+    },
+    "gtin": "2223334445556666",
+    "mtep_substitutions_allowed": false,
+    "warehouse": "Warehouse P",
+    "auditInfo": {
+      "createdBy": "designer",
+      "createdAt": "2024-01-29T15:00:00Z",
+      "lastModifiedBy": "designer",
+      "lastModifiedAt": "2024-01-31T17:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0017",
+    "productEnrichment": {
+      "facet_id": "FACET017",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Sports & Outdoors",
+      "brand": "SportGear",
+      "attributes": {
+        "type": "Yoga",
+        "size": "Standard",
+        "color": "Purple",
+        "material": "TPE"
+      }
+    },
+    "sku_full_info": {
+      "name": "Yoga Mat",
+      "description": "Premium non-slip yoga mat",
+      "price": 69.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 1.2,
+      "dimensions": {
+        "length": 180.0,
+        "width": 60.0,
+        "height": 0.5,
+        "unit": "cm"
+      },
+      "images": ["yoga_mat_1.jpg", "yoga_mat_2.jpg"]
+    },
+    "olifData": {
+      "origin": "Taiwan",
+      "importDate": "2024-02-02",
+      "complianceCertifications": ["OEKO-TEX", "ISO 14001", "REACH"]
+    },
+    "gtin": "3334445556667777",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse Q",
+    "auditInfo": {
+      "createdBy": "yoga_specialist",
+      "createdAt": "2024-01-31T10:00:00Z",
+      "lastModifiedBy": "yoga_specialist",
+      "lastModifiedAt": "2024-02-02T12:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0018",
+    "productEnrichment": {
+      "facet_id": "FACET018",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Electronics",
+      "brand": "TechCorp",
+      "attributes": {
+        "type": "Gaming",
+        "connectivity": "USB",
+        "color": "RGB"
+      }
+    },
+    "sku_full_info": {
+      "name": "Gaming Mouse",
+      "description": "High-precision gaming mouse with RGB lighting",
+      "price": 89.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.12,
+      "dimensions": {
+        "length": 12.5,
+        "width": 6.5,
+        "height": 4.0,
+        "unit": "cm"
+      },
+      "images": ["mouse_1.jpg", "mouse_2.jpg", "mouse_3.jpg"]
+    },
+    "olifData": {
+      "origin": "China",
+      "importDate": "2024-01-27",
+      "complianceCertifications": ["FCC", "CE", "RoHS", "WEEE"]
+    },
+    "gtin": "4445556667778888",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse R",
+    "auditInfo": {
+      "createdBy": "gaming_specialist",
+      "createdAt": "2024-01-25T14:00:00Z",
+      "lastModifiedBy": "gaming_specialist",
+      "lastModifiedAt": "2024-01-27T16:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0019",
+    "productEnrichment": {
+      "facet_id": "FACET019",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Beauty",
+      "brand": "BeautyPro",
+      "attributes": {
+        "type": "Makeup",
+        "volume": "15ml",
+        "finish": "Matte"
+      }
+    },
+    "sku_full_info": {
+      "name": "Liquid Lipstick",
+      "description": "Long-lasting liquid lipstick in matte finish",
+      "price": 19.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.05,
+      "dimensions": {
+        "length": 12.0,
+        "width": 2.0,
+        "height": 2.0,
+        "unit": "cm"
+      },
+      "images": ["lipstick_1.jpg", "lipstick_2.jpg"]
+    },
+    "olifData": {
+      "origin": "Italy",
+      "importDate": "2024-02-03",
+      "complianceCertifications": ["EU Cosmetics", "FDA", "ISO 22716"]
+    },
+    "gtin": "5556667778889999",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse S",
+    "auditInfo": {
+      "createdBy": "makeup_specialist",
+      "createdAt": "2024-02-01T11:00:00Z",
+      "lastModifiedBy": "makeup_specialist",
+      "lastModifiedAt": "2024-02-03T13:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0020",
+    "productEnrichment": {
+      "facet_id": "FACET020",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Books",
+      "brand": "BookPublisher",
+      "attributes": {
+        "language": "English",
+        "pages": "280",
+        "binding": "Hardcover",
+        "genre": "Fiction"
+      }
+    },
+    "sku_full_info": {
+      "name": "Science Fiction Novel",
+      "description": "Bestselling science fiction novel",
+      "price": 24.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.4,
+      "dimensions": {
+        "length": 21.0,
+        "width": 14.0,
+        "height": 2.5,
+        "unit": "cm"
+      },
+      "images": ["book_sf_1.jpg"]
+    },
+    "olifData": {
+      "origin": "UK",
+      "importDate": "2024-01-28",
+      "complianceCertifications": ["ISBN", "Library Binding"]
+    },
+    "gtin": "6667778889990000",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse T",
+    "auditInfo": {
+      "createdBy": "editor",
+      "createdAt": "2024-01-26T12:00:00Z",
+      "lastModifiedBy": "editor",
+      "lastModifiedAt": "2024-01-28T14:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0021",
+    "productEnrichment": {
+      "facet_id": "FACET021",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Toys",
+      "brand": "ToyWorld",
+      "attributes": {
+        "age_range": "5-12 years",
+        "type": "Construction",
+        "material": "ABS Plastic"
+      }
+    },
+    "sku_full_info": {
+      "name": "Robot Building Kit",
+      "description": "Educational robot building kit for kids",
+      "price": 79.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.8,
+      "dimensions": {
+        "length": 20.0,
+        "width": 20.0,
+        "height": 8.0,
+        "unit": "cm"
+      },
+      "images": ["robot_kit_1.jpg", "robot_kit_2.jpg"]
+    },
+    "olifData": {
+      "origin": "Japan",
+      "importDate": "2024-02-04",
+      "complianceCertifications": ["ASTM F963", "EN71", "JIS"]
+    },
+    "gtin": "7778889990001111",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse U",
+    "auditInfo": {
+      "createdBy": "toy_engineer",
+      "createdAt": "2024-02-02T10:00:00Z",
+      "lastModifiedBy": "toy_engineer",
+      "lastModifiedAt": "2024-02-04T12:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0022",
+    "productEnrichment": {
+      "facet_id": "FACET022",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Automotive",
+      "brand": "AutoCorp",
+      "attributes": {
+        "type": "Maintenance",
+        "compatibility": "Universal",
+        "material": "Synthetic"
+      }
+    },
+    "sku_full_info": {
+      "name": "Engine Oil",
+      "description": "High-performance synthetic engine oil",
+      "price": 34.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 1.0,
+      "dimensions": {
+        "length": 8.0,
+        "width": 8.0,
+        "height": 15.0,
+        "unit": "cm"
+      },
+      "images": ["oil_1.jpg", "oil_2.jpg"]
+    },
+    "olifData": {
+      "origin": "USA",
+      "importDate": "2024-01-29",
+      "complianceCertifications": ["API", "SAE", "ILSAC"]
+    },
+    "gtin": "8889990001112222",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse V",
+    "auditInfo": {
+      "createdBy": "auto_chemist",
+      "createdAt": "2024-01-27T13:00:00Z",
+      "lastModifiedBy": "auto_chemist",
+      "lastModifiedAt": "2024-01-29T15:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0023",
+    "productEnrichment": {
+      "facet_id": "FACET023",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Home & Garden",
+      "brand": "HomeDecor",
+      "attributes": {
+        "style": "Rustic",
+        "color": "Natural",
+        "material": "Bamboo"
+      }
+    },
+    "sku_full_info": {
+      "name": "Bamboo Cutting Board",
+      "description": "Eco-friendly bamboo cutting board",
+      "price": 39.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.6,
+      "dimensions": {
+        "length": 35.0,
+        "width": 25.0,
+        "height": 2.0,
+        "unit": "cm"
+      },
+      "images": ["cutting_board_1.jpg", "cutting_board_2.jpg"]
+    },
+    "olifData": {
+      "origin": "Vietnam",
+      "importDate": "2024-02-05",
+      "complianceCertifications": ["FSC", "ISO 9001", "Bamboo Certified"]
+    },
+    "gtin": "9990001112223333",
+    "mtep_substitutions_allowed": false,
+    "warehouse": "Warehouse W",
+    "auditInfo": {
+      "createdBy": "eco_designer",
+      "createdAt": "2024-02-03T11:00:00Z",
+      "lastModifiedBy": "eco_designer",
+      "lastModifiedAt": "2024-02-05T13:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0024",
+    "productEnrichment": {
+      "facet_id": "FACET024",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Sports & Outdoors",
+      "brand": "SportGear",
+      "attributes": {
+        "type": "Camping",
+        "size": "2-Person",
+        "color": "Blue",
+        "material": "Nylon"
+      }
+    },
+    "sku_full_info": {
+      "name": "Camping Tent",
+      "description": "Lightweight 2-person camping tent",
+      "price": 149.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 2.5,
+      "dimensions": {
+        "length": 50.0,
+        "width": 30.0,
+        "height": 15.0,
+        "unit": "cm"
+      },
+      "images": ["tent_1.jpg", "tent_2.jpg", "tent_3.jpg"]
+    },
+    "olifData": {
+      "origin": "South Korea",
+      "importDate": "2024-02-06",
+      "complianceCertifications": ["ISO 14001", "OEKO-TEX", "Waterproof Certified"]
+    },
+    "gtin": "0001112223334444",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse X",
+    "auditInfo": {
+      "createdBy": "outdoor_specialist",
+      "createdAt": "2024-02-04T09:00:00Z",
+      "lastModifiedBy": "outdoor_specialist",
+      "lastModifiedAt": "2024-02-06T11:00:00Z"
+    }
+  },
+  {
+    "skuId": "SKU0025",
+    "productEnrichment": {
+      "facet_id": "FACET025",
+      "facetSection": {
+        "transactable": true
+      },
+      "category": "Electronics",
+      "brand": "TechCorp",
+      "attributes": {
+        "type": "Audio",
+        "connectivity": "Bluetooth",
+        "color": "Black"
+      }
+    },
+    "sku_full_info": {
+      "name": "Portable Speaker",
+      "description": "Waterproof portable Bluetooth speaker",
+      "price": 129.99,
+      "currency": "USD",
+      "availability": "In Stock",
+      "weight": 0.8,
+      "dimensions": {
+        "length": 18.0,
+        "width": 8.0,
+        "height": 8.0,
+        "unit": "cm"
+      },
+      "images": ["speaker_1.jpg", "speaker_2.jpg"]
+    },
+    "olifData": {
+      "origin": "China",
+      "importDate": "2024-02-07",
+      "complianceCertifications": ["FCC", "CE", "IPX7", "Bluetooth SIG"]
+    },
+    "gtin": "1112223334445555",
+    "mtep_substitutions_allowed": true,
+    "warehouse": "Warehouse Y",
+    "auditInfo": {
+      "createdBy": "audio_specialist",
+      "createdAt": "2024-02-05T14:00:00Z",
+      "lastModifiedBy": "audio_specialist",
+      "lastModifiedAt": "2024-02-07T16:00:00Z"
+    }
+  }
+]
